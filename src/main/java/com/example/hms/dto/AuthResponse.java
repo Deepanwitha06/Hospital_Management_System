@@ -12,15 +12,15 @@ public class AuthResponse {
     public AuthResponse() {
     }
 
-    public AuthResponse(String accessToken) {
-        this.token = accessToken;
+    public AuthResponse(String token) {
+        this.token = token;
     }
 
     public String getToken() {
         return token;
     }
 
-    public void setToken(String accessToken) {
-        this.token = accessToken;
+    public void setToken(String token) {
+        this.token = token;
     }
 }

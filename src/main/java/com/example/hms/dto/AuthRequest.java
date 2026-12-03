@@ -24,33 +24,33 @@ public class AuthRequest {
     public AuthRequest() {
     }
 
-    public AuthRequest(String fullName, String emailAddress, String rawPassword) {
-        this.name = fullName;
-        this.email = emailAddress;
-        this.password = rawPassword;
+    public AuthRequest(String name, String email, String password) {
+        this.name = name;
+        this.email = email;
+        this.password = password;
     }
 
     public String getName() {
         return name;
     }
 
-    public void setName(String fullName) {
-        this.name = fullName;
+    public void setName(String name) {
+        this.name = name;
     }
 
     public String getEmail() {
         return email;
     }
 
-    public void setEmail(String emailAddress) {
-        this.email = emailAddress;
+    public void setEmail(String email) {
+        this.email = email;
     }
 
     public String getPassword() {
         return password;
     }
 
-    public void setPassword(String rawPassword) {
-        this.password = rawPassword;
+    public void setPassword(String password) {
+        this.password = password;
     }
 }
