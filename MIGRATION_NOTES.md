@@ -104,7 +104,7 @@ All internal method names and local variables were refactored for clarity and do
 1. **Duplicate Maven Dependency (`pom.xml`)**:
    - The upstream `pom.xml` declared `org.springframework.boot:spring-boot-starter-data-jpa-test` twice, causing Maven 3.10.0 to fail immediately with `ProjectBuildingException`. Removed the duplicate entry.
 2. **Hardcoded Database Password (`application.properties`)**:
-   - Upstream `application.properties` contained `spring.datasource.password=root`. Replaced with environment-variable placeholders (`${DB_URL:...}`, `${DB_USERNAME:...}`, `${DB_PASSWORD:}`) and added `.env.example` + `.env` ignore rules in `.gitignore`.
+   - Upstream `application.properties` contained a hardcoded default MySQL password. Replaced with environment-variable placeholders (`${DB_URL:...}`, `${DB_USERNAME:...}`, `${DB_PASSWORD:}`) and added `.env.example` + `.env` ignore rules in `.gitignore`.
 3. **Jackson 3 Creator Parameter Binding on DTOs**:
    - During live HTTP testing under Spring Boot 4.1.2 (which compiles with `-parameters` and uses Jackson 3), having multi-argument DTO constructor parameter names differ from JSON property keys caused `POST /api/patients` to fail with `HttpMessageNotReadableException: Cannot map null into type int`. Aligned constructor/setter parameter names on `AuthRequest`, `AuthResponse`, and `PatientDto` with their JSON property keys.
 4. **Explicit `@Repository` & `@PathVariable("id")` Annotations**:
@@ -116,8 +116,8 @@ All internal method names and local variables were refactored for clarity and do
 
 ## 7. Personalization & Privacy Review
 
-- Replaced upstream author tags (`Utakarsh` / `Utakarsh Jain`) with **Deepanwitha** across class Javadocs and `pom.xml` developer metadata.
-- Removed upstream personal names/emails (`"Utakarsh Jain"`, `"utakarsh@example.com"`, `"utakarsh@gmail.com"`) from `AuthRequestTest` and `UserTest` fixtures.
+- Replaced upstream author tags with **Deepanwitha** across class Javadocs and `pom.xml` developer metadata.
+- Removed upstream author names and personal-looking sample emails from `AuthRequestTest` and `UserTest` fixtures.
 - Verified zero personal credentials, API keys, or local file paths remain in committed files.
 
 ---
