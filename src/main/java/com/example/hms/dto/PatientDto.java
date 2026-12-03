@@ -35,75 +35,75 @@ public class PatientDto {
     }
 
     public PatientDto(
-            Long patientId,
-            String fullName,
-            int patientAge,
-            String patientGender,
-            String medicalCondition,
-            String residentialAddress,
-            String contactNumber) {
-        this.id = patientId;
-        this.name = fullName;
-        this.age = patientAge;
-        this.gender = patientGender;
-        this.disease = medicalCondition;
-        this.address = residentialAddress;
-        this.phoneNumber = contactNumber;
+            Long id,
+            String name,
+            int age,
+            String gender,
+            String disease,
+            String address,
+            String phoneNumber) {
+        this.id = id;
+        this.name = name;
+        this.age = age;
+        this.gender = gender;
+        this.disease = disease;
+        this.address = address;
+        this.phoneNumber = phoneNumber;
     }
 
     public Long getId() {
         return id;
     }
 
-    public void setId(Long patientId) {
-        this.id = patientId;
+    public void setId(Long id) {
+        this.id = id;
     }
 
     public String getName() {
         return name;
     }
 
-    public void setName(String fullName) {
-        this.name = fullName;
+    public void setName(String name) {
+        this.name = name;
     }
 
     public int getAge() {
         return age;
     }
 
-    public void setAge(int patientAge) {
-        this.age = patientAge;
+    public void setAge(int age) {
+        this.age = age;
     }
 
     public String getGender() {
         return gender;
     }
 
-    public void setGender(String patientGender) {
-        this.gender = patientGender;
+    public void setGender(String gender) {
+        this.gender = gender;
     }
 
     public String getDisease() {
         return disease;
     }
 
-    public void setDisease(String medicalCondition) {
-        this.disease = medicalCondition;
+    public void setDisease(String disease) {
+        this.disease = disease;
     }
 
     public String getAddress() {
         return address;
     }
 
-    public void setAddress(String residentialAddress) {
-        this.address = residentialAddress;
+    public void setAddress(String address) {
+        this.address = address;
     }
 
     public String getPhoneNumber() {
         return phoneNumber;
     }
 
-    public void setPhoneNumber(String contactNumber) {
-        this.phoneNumber = contactNumber;
+    public void setPhoneNumber(String phoneNumber) {
+        this.phoneNumber = phoneNumber;
     }
 }
